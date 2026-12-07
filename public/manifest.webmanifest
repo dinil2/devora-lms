@@ -1,0 +1,17 @@
+{
+  "name": "Devora LMS",
+  "short_name": "Devora",
+  "description": "Multi-teacher Learning Management System built for Sri Lankan tuition and school teachers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F2E8",
+  "theme_color": "#1F4D3A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
